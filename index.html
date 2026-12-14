@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self';connect-src 'none'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'"><title>RedactDesk | Share the issue, not the details</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><div class="chip">LOCAL WORKSPACE · SYNTHETIC SAMPLE</div><h1>RedactDesk<span>.</span></h1><p>Share the issue, not the sensitive details. Review every suggested removal before copying.</p></header>
+<div class="grid">
+<section><h2><span>01</span> Source note</h2><label for="source">Text to review</label><textarea id="source" maxlength="10000" rows="8" spellcheck="false"></textarea><div class="row"><button id="scan">Find suggestions</button><button id="manual" class="secondary">Redact selected text</button><button id="reset" class="secondary">Reset sample</button></div><p class="hint">Select any text in the note to mark it manually. Editing invalidates earlier suggestions.</p></section>
+<section><h2><span>02</span> Review removals</h2><p id="status" role="status"></p><div id="items"></div><p class="hint">Automatic checks only suggest obvious email addresses and labeled demo tokens. Review names, IDs, credentials and other context yourself.</p></section>
+<section class="export"><h2><span>03</span> Output preview</h2><pre id="output" aria-label="Redacted output"></pre><label class="review"><input id="review" type="checkbox"> I reviewed the preview for anything the checks may have missed.</label><button id="copy" disabled>Copy reviewed output</button><p id="copy-status" role="status"></p></section>
+</div><footer>No account, uploads, analytics, or saved history. This aid does not guarantee that text is safe to share.</footer>
+</main><script type="module" src="ui.mjs"></script></body></html>
